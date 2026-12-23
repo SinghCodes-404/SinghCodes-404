@@ -18,6 +18,7 @@ I like understanding how things work, then building something with it.
 - **[RailReserve](https://github.com/SinghCodes-404/rail-reserve)**: book a train berth, cancel it, and watch the waiting list move up
 - **[Photo Location Stamp](https://github.com/SinghCodes-404/photo-location-stamp)**: puts a small map and the place on your photos ([try it](https://singhcodes-404.github.io/photo-location-stamp/))
 - **[Glass Island](https://github.com/SinghCodes-404/glass-island)**: a Dynamic Island for Windows
+- **[Firefighting Robot Car](https://github.com/SinghCodes-404/firefighting-robot-car)**: my first-semester Arduino car that finds a flame and sprays it, now with redesigned code tested in simulation
 
 My desktop is in [hyprland-dotfiles](https://github.com/SinghCodes-404/hyprland-dotfiles).
 
