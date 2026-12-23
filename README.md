@@ -24,7 +24,7 @@ Plans which people each rescue team should pick up first when a river floods Tok
 </picture>
 </a></p>
 
-If the forecast of which roads will close is right, it brings in 25 to 31% more people than always going to the nearest group. Tested on four simulated floods.<br>
+If the forecast of which roads will close is right, it brings in 25 to 31% more people than always going to the nearest group. Tested on four simulated floods. [Try it in your browser](https://aegis-flood-rescue.vercel.app).<br>
 <sub>Python, FastAPI, PostgreSQL, TypeScript, React, Docker</sub>
 
 <table>
@@ -32,13 +32,13 @@ If the forecast of which roads will close is right, it brings in 25 to 31% more 
 <td width="50%" valign="top">
 <a href="https://github.com/SinghCodes-404/sentinel-money-trail"><img src="pictures/sentinel.webp" width="100%" alt="Stolen money flowing from four victims, through four accounts, to one person."></a>
 <p><b><a href="https://github.com/SinghCodes-404/sentinel-money-trail">SENTINEL</a></b><br>
-Follows stolen money from one bank account to the next and works out how much belongs to each victim. Started as a four-person hackathon project.<br>
+Follows stolen money from one bank account to the next and works out how much belongs to each victim. Started as a four-person hackathon project. <a href="https://sentinel-money-trail.vercel.app">Try it</a>.<br>
 <sub>The case shown is invented.</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/SinghCodes-404/smart-waste-dashboard"><img src="pictures/smart-waste.webp" width="100%" alt="Map of Chandigarh with bins coloured by how full they are and two trucks on their routes."></a>
 <p><b><a href="https://github.com/SinghCodes-404/smart-waste-dashboard">Smart Waste</a></b><br>
-Shows which waste bins in Chandigarh are filling up and plans the truck routes to empty them.<br>
+Shows which waste bins in Chandigarh are filling up and plans the truck routes to empty them. <a href="https://smart-waste-dashboard-lyart.vercel.app">Try it</a>.<br>
 <sub>The roads are real, the bins and trucks are simulated.</sub></p>
 </td>
 </tr>
@@ -46,12 +46,12 @@ Shows which waste bins in Chandigarh are filling up and plans the truck routes t
 <td width="50%" valign="top">
 <a href="https://github.com/SinghCodes-404/red-pen-scam-detector"><img src="pictures/red-pen.webp" width="100%" alt="A fake bank message with the suspicious words underlined in red, under the heading: This looks like a scam."></a>
 <p><b><a href="https://github.com/SinghCodes-404/red-pen-scam-detector">Red Pen</a></b><br>
-Checks a suspicious message or link and explains the signs of a scam, in English, Hindi and Hinglish.</p>
+Checks a suspicious message or link and explains the signs of a scam, in English, Hindi and Hinglish. <a href="https://red-pen-scam-detector.vercel.app">Try it</a>.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/SinghCodes-404/rail-reserve"><img src="pictures/rail-reserve.webp" width="100%" alt="A blue sleeper coach with a passenger name on each berth, and people waiting on the platform."></a>
 <p><b><a href="https://github.com/SinghCodes-404/rail-reserve">RailReserve</a></b><br>
-A train booking site where cancelling a ticket moves the next passengers up the waiting list.</p>
+A train booking site where cancelling a ticket moves the next passengers up the waiting list. <a href="https://rail-reserve-fawn.vercel.app">Try it</a>.</p>
 </td>
 </tr>
 </table>
