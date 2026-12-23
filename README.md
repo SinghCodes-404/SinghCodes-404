@@ -4,7 +4,7 @@ I like understanding how things work, then building something with it. I'm a sec
 
 I'm looking for a software development internship for summer 2027.
 
-[LinkedIn](https://www.linkedin.com/in/gurpreet-singh-7b033631a/) · [Email](mailto:gurpreet.thatsingh@gmail.com) · [Website](https://gurpreetsingh-dev.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/gurpreet-singh-7b033631a/) · [Email](mailto:gurpreet.thatsingh@gmail.com) · [Website](https://meetgurpreet.dev)
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SinghCodes-404/SinghCodes-404/sky/sky-phone.svg">
