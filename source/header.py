@@ -24,8 +24,12 @@ FACTS = [
     ("Looking for", "a summer 2027 internship"),
 ]
 THEMES = {
-    "dark": dict(text="#e6edf3", dim="#9198a1", key="#f0a02c", dots=["#dfe5ec", "#f0642f", "#f0a02c"]),
-    "light": dict(text="#1f2328", dim="#59636e", key="#b8430f", dots=["#1f2328", "#e2521d", "#f0a02c"]),
+    "dark": dict(text="#e6edf3", dim="#9198a1", key="#ffb638", dots=dict(
+        head="#3558d6", body="#5b8cff", arm="#3558d6", far="#2b47a8", belly="#f4f1e8", orange="#ff6b35", deep="#c94a1c", amber="#ffb638",
+        chair="#38b2a3", base="#23786f", lap="#aeb9c7", screen="#ffe9a8", ring="#c9b6ff", white="#ffffff", black="#14130f")),
+    "light": dict(text="#1f2328", dim="#59636e", key="#1f3f9e", dots=dict(
+        head="#1b2f7a", body="#4673dc", arm="#1b2f7a", far="#15265f", belly="#dbe3f1", orange="#ee5622", deep="#b8430f", amber="#f5a31a",
+        chair="#1f9486", base="#14655c", lap="#6b7686", screen="#ffd766", ring="#8a6fd6", white="#ffffff", black="#14130f")),
 }
 STYLE = """
 text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
@@ -57,7 +61,7 @@ def penguin(colours, spread=170, pieces=7):
     rng = random.Random(404)
     parts = {name: [] for name in PENGUIN["parts"]}
     for x, y, r, colour, part in PENGUIN["dots"]:
-        parts[PENGUIN["parts"][part]].append((x, y, r, colours[colour]))
+        parts[part].append((x, y, r, colours[colour]))
 
     def part(name, pivot=(0, 0)):
         groups = [[] for _ in range(1 if name == "eyes" else pieces)]
@@ -93,7 +97,7 @@ def facts(x, y, theme, size, line, keys):
 
 def header(theme, phone):
     if phone:
-        width, height, scale, x, y = 400, 548, .36, 63, 0
+        width, height, scale, x, y = 400, 566, .36, 63, 0
         info = facts(8, 358, theme, 13, 25, 94)
     else:
         width, height, scale, x, y = 846, 366, .405, 10, 4
