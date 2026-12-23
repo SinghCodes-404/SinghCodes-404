@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="header/phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="header/phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="header/wide-dark.svg">
-  <img src="header/wide-light.svg" width="100%" alt="A penguin on an office chair, typing on a laptop, drawn in dots, next to some facts. OS: Arch Linux, btw. Host: Chandigarh University, CSE '29. Kernel: deleted it once, it was a long night. Languages: Java, Python, C++, SQL. Working on: Python backend, SQL, data structures, machine learning. Looking for: a summer 2027 internship.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="penguin/phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="penguin/phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="penguin/wide-dark.svg">
+  <img src="penguin/wide-light.svg" width="100%" alt="A penguin on an office chair, typing on a laptop, drawn in dots, next to some facts. OS: Arch Linux, btw. Host: Chandigarh University, CSE '29. Kernel: deleted it once, it was a long night. Languages: Java, Python, C++, SQL. Working on: Python backend, SQL, data structures, machine learning. Looking for: a summer 2027 internship.">
 </picture>
 
 ## Hi, I'm Gurpreet

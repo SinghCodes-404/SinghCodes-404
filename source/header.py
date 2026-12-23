@@ -11,7 +11,7 @@ from html import escape
 from pathlib import Path
 
 HERE = Path(__file__).parent
-OUT = HERE.parent / "header"
+OUT = HERE.parent / "penguin"
 PENGUIN = json.loads((HERE / "penguin-dots.json").read_text())
 
 FACTS = [
