@@ -13,7 +13,7 @@ I like understanding how things work, then building something with it.
 
 - **[AEGIS](https://github.com/SinghCodes-404/aegis-flood-rescue)**: command rescue teams in a Tokyo flood and try to beat the algorithm
 - **[SENTINEL](https://github.com/SinghCodes-404/sentinel-money-trail)**: follows stolen money through a fraud case and works out whose money is left (started as a team project)
-- **Red Pen**: shows you why a message or link looks like a scam
+- **[Red Pen](https://github.com/SinghCodes-404/red-pen-scam-detector)**: shows you why a message or link looks like a scam
 - **[Smart Waste Dashboard](https://github.com/SinghCodes-404/smart-waste-dashboard)**: simulated bins and trucks on a live map of Chandigarh, and you can ride along in 3D
 - **[RailReserve](https://github.com/SinghCodes-404/rail-reserve)**: book a train berth, cancel it, and watch the waiting list move up
 - **[Photo Location Stamp](https://github.com/SinghCodes-404/photo-location-stamp)**: puts a small map and the place on your photos ([try it](https://singhcodes-404.github.io/photo-location-stamp/))
